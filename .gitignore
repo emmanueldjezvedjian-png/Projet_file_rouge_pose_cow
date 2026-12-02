@@ -7,7 +7,7 @@ __pycache__/
 *.jpeg
 *.npz
 
-# Données : contenu ignoré, mais les dossiers restent visibles
+# arborescence pour la partie fmpose3d
 fmpose3d/sample/*
 !fmpose3d/sample/.gitkeep
 fmpose3d/frames/*
