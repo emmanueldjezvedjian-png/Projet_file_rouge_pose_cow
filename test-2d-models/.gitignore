@@ -3,3 +3,4 @@ data_2D/
 *.avi
 *.pt
 *.pth
+.DS_Store
