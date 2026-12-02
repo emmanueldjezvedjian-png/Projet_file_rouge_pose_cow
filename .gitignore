@@ -6,3 +6,11 @@ __pycache__/
 *.png
 *.jpeg
 *.npz
+
+# Données : contenu ignoré, mais les dossiers restent visibles
+fmpose3d/sample/*
+!fmpose3d/sample/.gitkeep
+fmpose3d/frames/*
+!fmpose3d/frames/.gitkeep
+fmpose3d/predictions/*
+!fmpose3d/predictions/.gitkeep
